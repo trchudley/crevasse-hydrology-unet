@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+.ipynb_checkpoints
+
+# Data
+data/
+*tif
+
+# OS / other
+.DS_Store
+.vscode

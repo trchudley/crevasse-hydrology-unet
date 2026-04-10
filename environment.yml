@@ -1,0 +1,17 @@
+name: crev-hydro-unet-env
+channels:
+ - conda-forge
+dependencies:
+ - python
+ - tensorflow
+ - rioxarray
+ - geopandas
+ - numpy
+ - matplotlib
+ - tqdm
+ - pystack-client
+ - stackstac
+ - planetary-computer
+ - rasterio
+ - shapely
+ - xarray
