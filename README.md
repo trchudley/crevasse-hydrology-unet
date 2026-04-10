@@ -1,7 +1,7 @@
 # Crevasse Hydrology U-Net
 
 [![EarthArXiv Preprint - 10.31223/X5H45B](https://img.shields.io/badge/EarthArXiv_Preprint-10.31223%2FX5H45B-2ea44f)](https://doi.org/10.31223/X5H45B) 
-<!-- [![Zenodo - 10.5281/zenodo.17287272](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.17287272-blue)](https://doi.org/10.5281/zenodo.17287272) -->
+[![Zenodo - 10.5281/zenodo.19496372](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.19496372-blue)](https://doi.org/10.5281/zenodo.19496372)
 
 ![The model U-Net architecture](./images/architecture.jpg "The model U-Net architecture")
 
