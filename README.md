@@ -1,7 +1,7 @@
 # Crevasse Hydrology U-Net
 
-[![EarthArXiv Preprint - 10.31223/X5H45B](https://img.shields.io/badge/EarthArXiv_Preprint-10.31223%2FX5H45B-2ea44f)](https://doi.org/10.31223/X5H45B) 
-[![Zenodo - 10.5281/zenodo.19496372](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.19496372-blue)](https://doi.org/10.5281/zenodo.19496372)
+[![AGU Advances Paper - 10.1029/2025AV002150](https://img.shields.io/badge/EarthArXiv_Preprint-10.31223%2FX5H45B-2ea44f)](https://doi.org/10.1029/2025AV002150) 
+[![Zenodo Archive - 10.5281/zenodo.19496372](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.19496372-blue)](https://doi.org/10.5281/zenodo.19496372)
 
 ![The model U-Net architecture](./images/architecture.jpg "The model U-Net architecture")
 
@@ -12,7 +12,7 @@ This repository contains a [TensorFlow](https://www.tensorflow.org/) model, alon
 
 The model is associated with the following manuscript, which should be cited if used:
 
-> Chudley, T. R., Stokes, C. R., Lea, J. M., Winterbottom, T., Law, R., Clason, C. C., Wytiahlowsky, H. E., and Dechow, J. L. (_in review_). Seasonal ice dynamics control the timing of crevasse drainage at a fast-flowing outlet glacier. [Preprint DOI: 10.31223/X5H45B](https://doi.org/10.31223/X5H45B)
+> Chudley, T. R., Stokes, C. R., Lea, J. M., Winterbottom, T., Law, R., Clason, C. C., Wytiahlowsky, H. E., and Dechow, J. L. (2026). Seasonal ice dynamics control the timing of crevasse drainage at a fast-flowing outlet glacier. _AGU Advances_. _7_(3), e2025AV002150, [DOI: 10.1029/2025AV002150](https://doi.org/10.1029/2025AV002150)
 
 ## Notes on Installation
 
